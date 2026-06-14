@@ -1,0 +1,140 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:wght@400;500;600;700&display=swap");
+
+*,
+::before,
+::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background-color: var(--bg-body);
+  overflow-x: hidden;
+}
+
+:root {
+  --logo: #050f38;
+  --bg-body: #f8f9fa;
+  --header-content: #fdf3df;
+  --bg-profile-header: #d6c49e;
+  --middle-content-1: #e6eae3;
+  --middle-content-2: #e0f0f1;
+  --footer-content: #fef4e0;
+  --bg-profile-footer: #bfddde;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.2rem;
+  font-weight: 700;
+  font-size: 2rem;
+  letter-spacing: -0.15rem;
+  color: var(--logo);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 7.3rem;
+  margin: 0 4rem;
+  min-width: 850px;
+  color: var(--logo);
+}
+
+.nav ul {
+  display: inline-flex;
+  list-style-type: none;
+  gap: 32px;
+  font-weight: 600;
+}
+
+.flag-id {
+  box-shadow: 0.5px 0.5px 1px rgba(0, 0, 0, 0.5);
+  margin-bottom: 1.5px;
+}
+
+.header {
+  background-color: var(--header-content);
+  height: 35.3rem;
+}
+
+.header-content {
+  position: relative;
+  width: 80%;
+  height: 100%;
+  margin: 0 auto;
+  color: var(--logo);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 3rem;
+  text-wrap: nowrap;
+}
+
+.header-content h1 {
+  color: var(--logo);
+  font-weight: 800;
+  font-size: 2.5rem;
+}
+
+.header-content p {
+  line-height: 2rem;
+}
+
+.header-content h1 span {
+  box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.5);
+  padding-right: 0.23rem;
+}
+
+/* 
+.header-content h1 span {
+  position: relative;
+}
+
+.header-content h1 span::after {
+  position: absolute;
+  content: "";
+  height: 2px;
+  background-color: var(--bg-profile-header);
+  bottom: 0;
+  left: 0;
+  width: 100%;
+} */
+
+.header-content button {
+  cursor: pointer;
+  background-color: var(--logo);
+  color: var(--bg-body);
+  width: 25%;
+  text-align: center;
+  border: none;
+  outline: none;
+  padding: 0.7rem 1rem;
+  text-wrap: nowrap;
+}
+
+.my-profile-header img {
+  position: absolute;
+  bottom: 0;
+  right: 5rem;
+}
+
+.bg-myprofile {
+  height: 15rem;
+  width: 45%;
+  background-color: var(--bg-profile-header);
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  border-top-left-radius: 20rem;
+  border-top-right-radius: 20rem;
+}
