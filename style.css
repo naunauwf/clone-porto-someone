@@ -29,18 +29,8 @@ body {
   --bg-profile-footer: #bfddde;
 }
 
-.logo {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 1.2rem;
-  font-weight: 700;
-  font-size: 2rem;
-  letter-spacing: -0.15rem;
-  color: var(--logo);
-}
-
-.nav {
+/* navbar */
+.navbar {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -50,18 +40,30 @@ body {
   color: var(--logo);
 }
 
-.nav ul {
+.navbar-logo {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  font-weight: 700;
+  font-size: 2rem;
+  letter-spacing: -0.15rem;
+  color: var(--logo);
+}
+
+.navbar-list {
   display: inline-flex;
   list-style-type: none;
   gap: 32px;
   font-weight: 600;
+  cursor: pointer;
 }
 
-.flag-id {
+.navbar-flag {
   box-shadow: 0.5px 0.5px 1px rgba(0, 0, 0, 0.5);
-  margin-bottom: 1.5px;
+  margin-bottom: 0.9px;
 }
 
+/* header */
 .header {
   background-color: var(--header-content);
   height: 35.3rem;
@@ -76,41 +78,26 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: 3rem;
+  gap: 28px;
   text-wrap: nowrap;
 }
 
-.header-content h1 {
+.header-title {
   color: var(--logo);
   font-weight: 800;
   font-size: 2.5rem;
 }
 
-.header-content p {
-  line-height: 2rem;
-}
-
-.header-content h1 span {
+.header-title-highlight {
   box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.5);
   padding-right: 0.23rem;
 }
 
-/* 
-.header-content h1 span {
-  position: relative;
+.header-description {
+  line-height: 2rem;
 }
 
-.header-content h1 span::after {
-  position: absolute;
-  content: "";
-  height: 2px;
-  background-color: var(--bg-profile-header);
-  bottom: 0;
-  left: 0;
-  width: 100%;
-} */
-
-.header-content button {
+.header-cta {
   cursor: pointer;
   background-color: var(--logo);
   color: var(--bg-body);
@@ -122,13 +109,7 @@ body {
   text-wrap: nowrap;
 }
 
-.my-profile-header img {
-  position: absolute;
-  bottom: 0;
-  right: 5rem;
-}
-
-.bg-myprofile {
+.header-profile-bg {
   height: 15rem;
   width: 45%;
   background-color: var(--bg-profile-header);
@@ -137,4 +118,45 @@ body {
   bottom: 0;
   border-top-left-radius: 20rem;
   border-top-right-radius: 20rem;
+}
+
+.header-profile-img {
+  position: absolute;
+  bottom: -1.5rem;
+  right: 5rem;
+}
+
+.partners-container {
+  color: var(--logo);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 80%;
+  margin: 5rem auto 0 auto;
+}
+
+.partners-title {
+  color: var(--logo);
+  font-weight: 700;
+  font-size: 2rem;
+}
+
+.partners-title-question {
+  font-weight: 500;
+}
+
+.partners-images {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 2rem;
+  margin: 3rem 0;
+}
+
+.partners-images img {
+  display: block;
+  padding: 0 2.5rem;
+  width: 10rem;
+  height: 90px;
 }
