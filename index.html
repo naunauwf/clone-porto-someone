@@ -7,9 +7,11 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <!-- root -->
     <main>
-      <nav class="nav">
-        <div class="logo">
+      <!-- navbar -->
+      <nav class="navbar">
+        <div class="navbar-logo">
           <img
             src="images/5798be3ef226fd31d89356059e1f1dc9.webp"
             alt="mypfp"
@@ -18,7 +20,7 @@
           />
           <span>naufal</span>
         </div>
-        <ul>
+        <ul class="navbar-list">
           <li>Home</li>
           <li>Google Ads Services</li>
           <li>Google Ads Resources</li>
@@ -26,7 +28,7 @@
           <li>Contact</li>
           <li>
             <svg
-              class="flag-id"
+              class="navbar-flag"
               xmlns="https://www.w3.org/2000/svg"
               width="20"
               height="10"
@@ -38,23 +40,60 @@
           </li>
         </ul>
       </nav>
+      <!-- header -->
       <header class="header">
         <section class="header-content">
-          <h1>
-            Your Google Ads<br />Campaigns <span>Perform Better</span><br />
+          <div class="header-title">
+            Your Google Ads<br />Campaigns
+            <span class="header-title-highlight">Perform Better</span><br />
             With Me Behind The Wheel.
-          </h1>
-          <p>
+          </div>
+          <p class="header-description">
             I'll get most out of your Google Ads campaigns or teach you<br />the
             intricacies so you can do it yourself!
           </p>
-          <button>I want to outsource Google Ads</button>
-          <div class="my-profile-header">
-            <div class="bg-myprofile"></div>
-            <img src="/images/me.jpg" alt="me" width="300" height="500" />
+          <button class="header-cta">I want to outsource Google Ads</button>
+          <div class="header-profile">
+            <div class="header-profile-bg"></div>
+            <img
+              class="header-profile-img"
+              src="/images/me.jpg"
+              alt="me"
+              width="300"
+              height="500"
+            />
           </div>
         </section>
       </header>
+      <!-- section content 1 -->
+      <section class="partners">
+        <div class="partners-container">
+          <div class="partners-title">I work with the best companies</div>
+          <div class="partners-wave-line"></div>
+          <svg width="200" height="50">
+            <path
+              d="M0 25 Q 25 0, 50 25 T 100 25 T 150 25 T 200 25"
+              stroke="#d6c49e"
+              fill="transparent"
+            />
+          </svg>
+          <div class="partners-title-question">May i add you to the list?</div>
+          <div class="partners-images">
+            <img src="images/AAPL.svg" alt="image-1" />
+            <img src="images/AMZN_BIG.svg" alt="image-2" />
+            <img src="images/AMD_BIG.svg" alt="image-3" />
+            <img src="images/WMT_BIG.svg" alt="image-4" />
+            <img src="images/TSLA_BIG.svg" alt="image-5" />
+            <img src="images/SPCX_BIG.svg" alt="image-6" />
+            <img src="images/microsoft.svg" alt="image-7" />
+            <img src="images/NVDA_BIG.svg" alt="image-8" />
+            <img src="images/INTC.svg" alt="image-9" />
+            <img src="images/JPM_BIG.svg" alt="image-10" />
+            <img src="images/MA.svg" alt="image-11" />
+            <img src="images/GOOG_BIG.svg" alt="image-12" />
+          </div>
+        </div>
+      </section>
     </main>
   </body>
 </html>
